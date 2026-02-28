@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Athen Trip Map School</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f7f7f7;
+        color: #1f2937;
+      }
+      main {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+      h1 {
+        margin-top: 0;
+      }
+      .map-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 20px;
+      }
+      .map-card {
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        overflow: hidden;
+      }
+      .map-card h2 {
+        font-size: 1.05rem;
+        margin: 0;
+        padding: 14px 16px;
+      }
+      .map-card iframe {
+        width: 100%;
+        height: 420px;
+        border: 0;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Pre-Planned Google Maps Routes</h1>
+      <p>Use the maps below to view and follow the pre-planned routes.</p>
+
+      <section class="map-grid" aria-label="Embedded Google maps">
+        <article class="map-card">
+          <h2>Nørreport Station → Terminal building (Kastrup)</h2>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d35874.492045458646!2d12.568396337006716!3d55.65510432429926!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e3!4m5!1s0x4652539a5b8df5ff%3A0x63e2f744bb4bdfc7!2sN%C3%B8rreport%20Station%2C%20N%C3%B8rre%20Voldgade%2080A%2C%201358%20K%C3%B8benhavn!3m2!1d55.6831798!2d12.5714033!4m5!1s0x4653ab70a76214a9%3A0x4485d77ed4c3a27d!2sTerminal%20building%2C%202770%20Kastrup!3m2!1d55.6288894!2d12.6442252!5e1!3m2!1sen!2sdk!4v1772275684609!5m2!1sen!2sdk"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Route from Nørreport Station to Terminal building"
+          ></iframe>
+        </article>
+
+        <article class="map-card">
+          <h2>Vindebyvej 33B (Herlev) → Nørreport Station</h2>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d35837.30417080039!2d12.460165737647655!3d55.6956781779207!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e3!4m5!1s0x465250499472f761%3A0xce526ea01c7617db!2sVindebyvej%2033B%2C%202730%20Herlev%2C%20Danmark!3m2!1d55.7284862!2d12.4327344!4m5!1s0x4652539a5b8df5ff%3A0x63e2f744bb4bdfc7!2sN%C3%B8rreport%20Station%2C%20N%C3%B8rre%20Voldgade%2080A%2C%201358%20K%C3%B8benhavn!3m2!1d55.6831798!2d12.5714033!5e1!3m2!1sen!2sdk!4v1772275979170!5m2!1sen!2sdk"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Route from Vindebyvej 33B to Nørreport Station"
+          ></iframe>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
